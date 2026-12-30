@@ -1,0 +1,5 @@
+name: iraqi_tafqeet
+description: Writes Iraqi dinar amounts in grammatically correct Arabic words for receipts and invoices.
+version: 0.1.0
+environment:
+  sdk: ^3.0.0
