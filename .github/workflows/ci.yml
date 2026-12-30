@@ -13,3 +13,4 @@ jobs:
       - run: dart analyze --fatal-infos
       - run: dart test/tafqeet_test.dart
       - run: dart example/main.dart
+      - run: dart pub publish --dry-run
