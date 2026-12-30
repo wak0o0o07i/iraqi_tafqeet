@@ -35,8 +35,7 @@ void main() {
     }
   });
   if (tafqeetIqd(5000, receipt: true, iraqi: true) !=
-      'فقط خمسة آلاف دينار عراقي لا غير')
-    failed++;
+      'فقط خمسة آلاف دينار عراقي لا غير') failed++;
   for (var n = 0; n <= 200000; n++) {
     final s = tafqeetIqd(n);
     if (s.isEmpty || s.contains('  ')) failed++;
